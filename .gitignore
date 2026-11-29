@@ -1,0 +1,7 @@
+routewise
+test_phase1
+test_phase2
+*.o
+*.exe
+.DS_Store
+*.docx

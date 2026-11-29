@@ -1,0 +1,34 @@
+# RouteWise sample city network
+# L|<location>          adds a location
+# R|<from>|<to>|<km>    adds a two-way road
+L|Warehouse
+L|City Center
+L|University
+L|Hospital
+L|Airport
+L|Railway Station
+L|Industrial Area
+L|Residential Area
+L|Stadium
+L|Shopping Mall
+L|Bus Terminal
+L|Port
+R|Warehouse|City Center|5
+R|Warehouse|Industrial Area|8
+R|Warehouse|Airport|25
+R|City Center|University|6
+R|City Center|Hospital|4
+R|City Center|Railway Station|7
+R|City Center|Shopping Mall|3
+R|University|Airport|7
+R|University|Residential Area|5
+R|University|Hospital|9
+R|Hospital|Residential Area|6
+R|Railway Station|Airport|8
+R|Railway Station|Bus Terminal|4
+R|Industrial Area|Port|10
+R|Industrial Area|Residential Area|12
+R|Port|Bus Terminal|11
+R|Shopping Mall|Stadium|5
+R|Stadium|Residential Area|8
+R|Bus Terminal|Stadium|6

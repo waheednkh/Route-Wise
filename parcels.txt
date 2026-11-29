@@ -1,0 +1,16 @@
+# trackingId|customerId|source|destination|weightKg|priority(1-5)|request(N=normal, U=urgent, -=none)
+TRK1001|1|Warehouse|Airport|2.5|3|N
+TRK1002|2|Warehouse|Hospital|1.2|5|U
+TRK1003|3|Warehouse|University|4.0|2|N
+TRK1004|4|Warehouse|Railway Station|0.8|4|U
+TRK1005|5|Warehouse|Residential Area|6.5|1|N
+TRK1006|6|Warehouse|Shopping Mall|3.3|3|N
+TRK1007|7|Warehouse|Hospital|0.5|5|U
+TRK1008|8|Warehouse|Stadium|7.0|2|N
+TRK1009|9|Warehouse|Port|12.0|1|-
+TRK1010|10|Warehouse|Bus Terminal|2.0|4|U
+TRK1011|1|Warehouse|Industrial Area|9.5|2|-
+TRK1012|2|Warehouse|City Center|1.0|3|N
+TRK1013|3|Warehouse|Airport|0.3|5|U
+TRK1014|4|Warehouse|University|2.2|3|-
+TRK1015|5|Warehouse|Hospital|1.7|4|-

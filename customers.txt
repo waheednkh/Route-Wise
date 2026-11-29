@@ -1,0 +1,11 @@
+# id|name|phone|address
+1|Ayesha Khan|0300-1234567|House 12, Street 4, University Town
+2|Bilal Ahmed|0301-2345678|Flat 5, Saddar Road
+3|Chaudhry Traders|0302-3456789|Shop 8, Industrial Estate
+4|Dr. Fatima Noor|0303-4567890|Hayatabad Phase 3
+5|Hamza Ali|0304-5678901|Gulberg Block B
+6|Iqra Malik|0305-6789012|Cantt Area, Lane 9
+7|Junaid Raza|0306-7890123|Model Town
+8|Kiran Shah|0307-8901234|Stadium Road
+9|Laiba Tariq|0308-9012345|Peshawar Ring Road
+10|Mubashir Hussain|0309-0123456|Bus Stand Colony
